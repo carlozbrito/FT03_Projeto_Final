@@ -2,7 +2,7 @@
 
 Pipeline de dados ponta a ponta no Databricks que extrai dados de APIs públicas (BACEN, IBGE, WeatherAPI), aterrissa o JSON bruto em um Unity Catalog Volume e o processa pelas camadas **Bronze → Silver → Gold** até tabelas de negócio prontas para análise.
 
-**Autor:** carlos.brito@compasso.com.br
+**Autor:** carlos_brito
 
 ## Arquitetura
 

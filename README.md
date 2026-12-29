@@ -49,7 +49,5 @@ Tudo vive no catálogo `ft03`:
 
 ## Como executar
 1. Executar o JOB: FT03_Final
-4. Rodar **Camada_Silver** para limpar, tipar e padronizar os dados.
-5. Rodar **Camada_Gold** para materializar as tabelas de negócio (Delta, com histórico de versões).
 
 > A API key do WeatherAPI é lida do secret scope `final_project` (chave `api_k`) — não fica em texto claro no código.

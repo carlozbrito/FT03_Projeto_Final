@@ -48,10 +48,7 @@ Tudo vive no catálogo `ft03`:
 | WeatherAPI | current.json | Clima atual das 27 capitais |
 
 ## Como executar
-
-1. Rodar **Config_Ambiente** (uma vez, para criar catálogo/schemas/volume).
-2. Rodar **Extrações_Pouso** para extrair e aterrissar os JSONs do dia no volume.
-3. Rodar **Camada_Bronze** para carregar os JSONs do volume para as tabelas bronze.
+1. Executar o JOB: FT03_Final
 4. Rodar **Camada_Silver** para limpar, tipar e padronizar os dados.
 5. Rodar **Camada_Gold** para materializar as tabelas de negócio (Delta, com histórico de versões).
 
